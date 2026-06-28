@@ -1,0 +1,28 @@
+{
+  "name": "@upcify/mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for Upcify — barcode → product lookup, search, and ingest as MCP tools.",
+  "type": "module",
+  "bin": { "upcify-mcp": "./dist/index.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "keywords": ["upcify", "mcp", "model-context-protocol", "barcode", "upc", "ai", "tools"],
+  "license": "MIT",
+  "homepage": "https://upcify.net",
+  "repository": { "type": "git", "url": "git+https://github.com/UPCify/mcp.git" },
+  "bugs": { "url": "https://github.com/UPCify/mcp/issues" },
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@upcify/sdk": "^0.1.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
